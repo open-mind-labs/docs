@@ -1,0 +1,41 @@
+name: Release documentation
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: docs-release
+  queue: max
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Determine version
+        id: version
+        env:
+          BEFORE: ${{ github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+        run: echo "tag=$(python3 .github/scripts/docs_version.py)" >> "$GITHUB_OUTPUT"
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.version.outputs.tag }}
+          HEAD_SHA: ${{ github.sha }}
+        run: |
+          if output=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" 2>&1); then
+            echo "Release $TAG already exists."
+          elif [[ "$output" == *"HTTP 404"* ]]; then
+            gh release create "$TAG" --target "$HEAD_SHA" --generate-notes
+          else
+            echo "$output" >&2
+            exit 1
+          fi
