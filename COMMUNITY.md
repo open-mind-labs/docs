@@ -1,18 +1,20 @@
 # Community
 
-OpenMind Labs brings people together to build open AI infrastructure and applications.
+OpenMind Labs brings people together to build open model inference and
+orchestration infrastructure.
 
 ## Purpose
 
-Create a collaborative ecosystem where independent projects can develop, share and operate useful AI infrastructure and services.
+Create a community-operated platform that makes different AI models accessible
+to compatible applications and harnesses.
 
 The initial direction includes:
 
 - AI infrastructure and model deployment
-- Model and agent orchestration
+- Model discovery, routing and orchestration
 - Authentication and access
-- APIs and developer tools
-- Evaluation, observability and operations
+- APIs and client interoperability
+- Model evaluation, observability and operations
 
 This is a community-led effort. It is not a promise that every idea will become a funded or maintained project.
 
@@ -48,3 +50,13 @@ Project maintainers are responsible for the work in their project. Maintainers a
 - Keep work scoped and record outcomes clearly.
 - Review changes constructively.
 - Give project maintainers responsibility for technical decisions in their repositories.
+
+## Possible workstreams
+
+Members can organize around infrastructure, model inference, model APIs and
+routing, or security and reliability. Documentation, testing, evaluation and
+community work support all of these areas.
+
+Workstreams are informal starting points, not established teams or assigned
+roles. Contributors can participate in more than one and identify owners as
+work begins.

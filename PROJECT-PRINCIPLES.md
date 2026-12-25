@@ -25,7 +25,7 @@ Projects under OpenMind Labs can choose their own architecture and implementatio
 
 ## AI systems
 
-- Measure model and agent behavior where practical.
+- Measure model quality and inference behavior where practical.
 - Separate model configuration, prompts and application code from sensitive infrastructure details.
 - Preserve enough provenance to understand what model, configuration and data produced a result.
 - Treat generated output as untrusted until validated for its intended use.
@@ -36,7 +36,7 @@ Projects under OpenMind Labs can choose their own architecture and implementatio
 - Apply least privilege and secure defaults.
 - Authenticate users and authorize operations at service boundaries.
 - Minimize collection and retention of personal or sensitive data.
-- Do not assume that a hosted model or agent can access a system safely without explicit controls.
+- Treat client input and model output as untrusted; enforce access controls at service boundaries.
 
 ## Operations
 

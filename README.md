@@ -1,8 +1,12 @@
 # OpenMind Labs
 
-OpenMind Labs is a community for building an open ecosystem of AI infrastructure and applications.
+OpenMind Labs is a community building an open, model-agnostic AI inference and
+orchestration platform.
 
-Our goal is to enable projects that can deploy services on shared infrastructure, serve and route different models, orchestrate models and agents, authenticate users, and provide a complete generative AI system.
+OpenMind aims to provide unified access to models for coding, reasoning and
+other tasks through standard APIs. People can use compatible tools such as
+OpenCode, their own applications or other harnesses as clients; OpenMind
+focuses on model access, serving and infrastructure, not running the harness.
 
 This repository documents how the community works. Technical implementation belongs in project repositories.
 
@@ -11,6 +15,7 @@ This repository documents how the community works. Technical implementation belo
 - [Community and membership](COMMUNITY.md)
 - [Governance and roles](GOVERNANCE.md)
 - [Projects and lifecycle](PROJECTS.md)
+- [Proposed ecosystem architecture](ECOSYSTEM.md)
 - [Shared project principles](PROJECT-PRINCIPLES.md)
 - [Project proposal process](PROJECT-PROPOSAL.md)
 - [Engineering baseline](ENGINEERING.md)
@@ -18,18 +23,17 @@ This repository documents how the community works. Technical implementation belo
 - [Code of Conduct](CODE_OF_CONDUCT.md)
 - [Security](SECURITY.md)
 
-## The ecosystem
+## What we are building
 
-OpenMind Labs projects may work on:
+- Shared infrastructure and model serving
+- A model API for compatible applications and harnesses
+- Model discovery, selection and routing
+- Authentication, access and usage management
+- Model evaluation, observability and operations
 
-- AI infrastructure and deployment
-- Model serving, routing and lifecycle
-- Agent orchestration
-- Authentication and access control
-- Developer tools and APIs
-- Evaluation, observability and operations
-
-Projects are independent, but share community values and coordinate through this repository.
+The `platform` and `model-orchestration` repositories separate infrastructure
+and deployment from the model API and orchestration. See the
+[project catalog](PROJECTS.md) and [architecture](ECOSYSTEM.md).
 
 ## Community status
 
