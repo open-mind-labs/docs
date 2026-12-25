@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="1110" viewBox="0 0 1450 1110">
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#526779"/></marker></defs>
+<rect width="1450" height="1110" fill="#fff"/>
+<text x="50" y="53" font-family="DejaVu Sans, sans-serif" font-size="37" fill="#142c36" font-weight="700" text-anchor="start">OpenMind</text>
+<text x="50" y="87" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#536677" font-weight="500" text-anchor="start">Layered AI inference architecture</text>
+<text x="1400" y="55" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#536677" font-weight="500" text-anchor="end">Community-operated infrastructure</text>
+<text x="1400" y="80" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#225744" font-weight="600" text-anchor="end">Self-hosted open-weight models</text>
+<rect x="50" y="113" width="1350" height="98" rx="7" fill="#f7f9fa" stroke="#7b8d9b" stroke-width="1.4"/>
+<text x="67" y="140" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#172635" font-weight="700" text-anchor="start">Clients &amp; applications</text>
+<path d="M67 152 H1383" stroke="#d7e0e5" stroke-width="1"/>
+<rect x="67.0" y="162" width="211.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="172.5" y="182" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">OpenCode</text>
+<rect x="288.0" y="162" width="211.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="393.5" y="182" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Cline</text>
+<rect x="509.0" y="162" width="211.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="614.5" y="182" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Continue</text>
+<rect x="730.0" y="162" width="211.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="835.5" y="182" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Other agent harnesses</text>
+<rect x="951.0" y="162" width="211.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="1056.5" y="182" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Custom applications</text>
+<rect x="1172.0" y="162" width="211.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="1277.5" y="182" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">OpenMind Console</text>
+<text x="725" y="234" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#536677" font-weight="500" text-anchor="middle">HTTPS · Standard inference APIs</text>
+<path d="M390 211 V249" fill="none" stroke="#526779" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="50" y="274" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#345970" font-weight="700" text-anchor="start">Inference data plane</text>
+<text x="825" y="274" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#366853" font-weight="700" text-anchor="start">Infrastructure control plane</text>
+<rect x="50" y="288" width="680" height="163" rx="7" fill="#f5f8fa" stroke="#416b86" stroke-width="1.4"/>
+<text x="67" y="315" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#172635" font-weight="700" text-anchor="start">Access layer</text>
+<text x="714" y="315" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#416b86" font-weight="600" text-anchor="end">access</text>
+<path d="M67 327 H713" stroke="#d7e0e5" stroke-width="1"/>
+<rect x="67.0" y="337" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="226.0" y="357" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">API gateway</text>
+<rect x="395.0" y="337" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="554.0" y="357" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Keycloak / OIDC</text>
+<rect x="67.0" y="373" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="226.0" y="393" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">API keys</text>
+<rect x="395.0" y="373" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="554.0" y="393" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Authorization / RBAC</text>
+<rect x="67.0" y="409" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="226.0" y="429" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Rate limits &amp; quotas</text>
+<rect x="395.0" y="409" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="554.0" y="429" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Tenant &amp; access policies</text>
+<path d="M390 451 V471" fill="none" stroke="#526779" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="50" y="475" width="680" height="199" rx="7" fill="#f5f8fa" stroke="#416b86" stroke-width="1.4"/>
+<text x="67" y="502" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#172635" font-weight="700" text-anchor="start">Model orchestration</text>
+<text x="714" y="502" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#416b86" font-weight="600" text-anchor="end">model-orchestration</text>
+<path d="M67 514 H713" stroke="#d7e0e5" stroke-width="1"/>
+<rect x="67.0" y="524" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="226.0" y="544" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Chat / Responses / Messages adapters</text>
+<rect x="395.0" y="524" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="554.0" y="544" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Model registry &amp; discovery</text>
+<rect x="67.0" y="560" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="226.0" y="580" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Capability matching</text>
+<rect x="395.0" y="560" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="554.0" y="580" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Model routing</text>
+<rect x="67.0" y="596" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="226.0" y="616" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Load balancing &amp; fallback</text>
+<rect x="395.0" y="596" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="554.0" y="616" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Health / capacity awareness</text>
+<rect x="67.0" y="632" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="226.0" y="652" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Request streaming</text>
+<rect x="395.0" y="632" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="554.0" y="652" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Usage tracking</text>
+<path d="M390 674 V694" fill="none" stroke="#526779" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="50" y="698" width="680" height="235" rx="7" fill="#eef6f1" stroke="#3b7756" stroke-width="1.4"/>
+<text x="67" y="725" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#172635" font-weight="700" text-anchor="start">Model inference</text>
+<text x="714" y="725" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#3b7756" font-weight="600" text-anchor="end">model-inference</text>
+<path d="M67 737 H713" stroke="#d7e0e5" stroke-width="1"/>
+<rect x="67.0" y="747" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="226.0" y="767" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Coding / reasoning / general</text>
+<rect x="395.0" y="747" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="554.0" y="767" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Vision / audio / embeddings</text>
+<rect x="67.0" y="783" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="226.0" y="803" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Qwen · DeepSeek · Llama</text>
+<rect x="395.0" y="783" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="554.0" y="803" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Mistral · Gemma</text>
+<rect x="67.0" y="819" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="226.0" y="839" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">vLLM / SGLang</text>
+<rect x="395.0" y="819" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="554.0" y="839" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Model deployment &amp; lifecycle</text>
+<rect x="67.0" y="855" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="226.0" y="875" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Model weights / KV cache</text>
+<rect x="395.0" y="855" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="554.0" y="875" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Scaling &amp; batching</text>
+<rect x="67.0" y="891" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="226.0" y="911" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">GPU optimization</text>
+<rect x="395.0" y="891" width="318.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="554.0" y="911" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Inference health / metrics</text>
+<rect x="825" y="288" width="575" height="163" rx="7" fill="#f7f9fa" stroke="#7b8d9b" stroke-width="1.4"/>
+<text x="842" y="315" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#172635" font-weight="700" text-anchor="start">GitOps</text>
+<text x="1384" y="315" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#7b8d9b" font-weight="600" text-anchor="end">infrastructure bootstrap</text>
+<path d="M842 327 H1383" stroke="#d7e0e5" stroke-width="1"/>
+<rect x="842.0" y="337" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="974.75" y="357" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Argo CD</text>
+<rect x="1117.5" y="337" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="1250.25" y="357" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Root applications</text>
+<rect x="842.0" y="373" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="974.75" y="393" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Versioned releases</text>
+<rect x="1117.5" y="373" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="1250.25" y="393" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Deployment policies</text>
+<rect x="842.0" y="409" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="974.75" y="429" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Each repository owns its manifests</text>
+<rect x="1117.5" y="409" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="1250.25" y="429" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Environment configuration</text>
+<path d="M1112 451 V471" fill="none" stroke="#526779" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="825" y="475" width="575" height="199" rx="7" fill="#f2f7f3" stroke="#3b7756" stroke-width="1.4"/>
+<text x="842" y="502" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#172635" font-weight="700" text-anchor="start">Platform layer</text>
+<text x="1384" y="502" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#3b7756" font-weight="600" text-anchor="end">platform</text>
+<path d="M842 514 H1383" stroke="#d7e0e5" stroke-width="1"/>
+<rect x="842.0" y="524" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="974.75" y="544" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Crossplane providers</text>
+<rect x="1117.5" y="524" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="1250.25" y="544" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">XRDs</text>
+<rect x="842.0" y="560" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="974.75" y="580" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Compositions</text>
+<rect x="1117.5" y="560" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="1250.25" y="580" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Composition functions</text>
+<rect x="842.0" y="596" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="974.75" y="616" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Platform APIs</text>
+<rect x="1117.5" y="596" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="1250.25" y="616" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Resource reconciliation</text>
+<rect x="842.0" y="632" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="974.75" y="652" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">PostgreSQL / DNS / Storage</text>
+<rect x="1117.5" y="632" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="1250.25" y="652" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">GPU compute abstractions</text>
+<path d="M1112 674 V694" fill="none" stroke="#526779" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="825" y="698" width="575" height="235" rx="7" fill="#f7f9fa" stroke="#7b8d9b" stroke-width="1.4"/>
+<text x="842" y="725" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#172635" font-weight="700" text-anchor="start">Infrastructure layer</text>
+<text x="1384" y="725" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#7b8d9b" font-weight="600" text-anchor="end">infrastructure</text>
+<path d="M842 737 H1383" stroke="#d7e0e5" stroke-width="1"/>
+<rect x="842.0" y="747" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="974.75" y="767" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Terraform / Ansible</text>
+<rect x="1117.5" y="747" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="1250.25" y="767" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Kubernetes</text>
+<rect x="842.0" y="783" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="974.75" y="803" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">CPU / GPU node pools</text>
+<rect x="1117.5" y="783" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="1250.25" y="803" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Networking &amp; storage</text>
+<rect x="842.0" y="819" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="974.75" y="839" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Cluster bootstrap</text>
+<rect x="1117.5" y="819" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="1250.25" y="839" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">GPU drivers</text>
+<rect x="842.0" y="855" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="974.75" y="875" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Cluster add-ons</text>
+<rect x="1117.5" y="855" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="1250.25" y="875" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Observability stack</text>
+<rect x="842.0" y="891" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="974.75" y="911" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Secrets foundation</text>
+<rect x="1117.5" y="891" width="265.5" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="1250.25" y="911" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Shared cluster services</text>
+<path d="M825 530 H776 V369 H734" fill="none" stroke="#526779" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<path d="M825 585 H776 V575 H734" fill="none" stroke="#526779" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<path d="M825 638 H776 V810 H734" fill="none" stroke="#526779" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<text x="778" y="464" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#172635" font-weight="400" text-anchor="start"></text>
+<path d="M1112 933 V948" fill="none" stroke="#526779" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M390 933 V948" fill="none" stroke="#526779" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="50" y="952" width="1350" height="99" rx="7" fill="#f7f9fa" stroke="#7b8d9b" stroke-width="1.4"/>
+<text x="67" y="979" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#172635" font-weight="700" text-anchor="start">Physical &amp; cloud resources</text>
+<path d="M67 991 H1383" stroke="#d7e0e5" stroke-width="1"/>
+<rect x="67.0" y="1001" width="211.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="172.5" y="1021" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Bare metal</text>
+<rect x="288.0" y="1001" width="211.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="393.5" y="1021" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">GPU hardware</text>
+<rect x="509.0" y="1001" width="211.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="614.5" y="1021" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">CPU compute</text>
+<rect x="730.0" y="1001" width="211.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="835.5" y="1021" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Networks</text>
+<rect x="951.0" y="1001" width="211.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="1056.5" y="1021" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Persistent storage</text>
+<rect x="1172.0" y="1001" width="211.0" height="29" rx="4" fill="#ffffff" stroke="#d6dfe5" stroke-width="1"/>
+<text x="1277.5" y="1021" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#2d4050" font-weight="500" text-anchor="middle">Cloud / data centers</text>
+<text x="50" y="1082" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#425563" font-weight="500" text-anchor="start">Shared concerns: security · privacy · observability · evaluation · reliability · CI/CD</text>
+<path d="M1114 1077 H1151" fill="none" stroke="#526779" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="1160" y="1082" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#536677" font-weight="400" text-anchor="start">Resource management</text>
+</svg>

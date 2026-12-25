@@ -5,29 +5,24 @@ platform that existing applications and harnesses can connect to.
 
 ## Repository catalog
 
-The repositories exist; their project scopes and ownership can evolve through
-community discussion. A repository's existence does not imply its proposed
-features are implemented.
+The six repositories exist, but their intended features are not necessarily
+implemented. Technical project lifecycle stages are not yet confirmed.
 
-| Repository | Repository status | Purpose |
-| --- | --- | --- |
-| [docs](https://github.com/open-mind-labs/docs) | Existing | Community, governance, shared principles and project catalog |
-| [platform](https://github.com/open-mind-labs/platform) | Existing | Deploy and operate shared infrastructure, model serving and supporting services |
-| [model-orchestration](https://github.com/open-mind-labs/model-orchestration) | Existing | Provide the model API, discovery, routing and usage policies |
+| Repository | Responsibility |
+| --- | --- |
+| [docs](https://github.com/open-mind-labs/docs) | Community, governance, shared principles and project catalog |
+| [access](https://github.com/open-mind-labs/access) | Identity, authentication, authorization, gateway and access policies |
+| [model-orchestration](https://github.com/open-mind-labs/model-orchestration) | Model APIs, discovery, request routing and orchestration |
+| [model-inference](https://github.com/open-mind-labs/model-inference) | Model deployment, inference engines, serving and model lifecycle |
+| [platform](https://github.com/open-mind-labs/platform) | Crossplane-based platform APIs and reusable resource abstractions |
+| [infrastructure](https://github.com/open-mind-labs/infrastructure) | Infrastructure provisioning, Kubernetes, GPU resources and cluster bootstrap |
 
-`platform` owns deployment and operations; `model-orchestration` owns the
-client-facing model interface and orchestration. The projects should integrate
-existing technologies where practical rather than build replacements for
-Kubernetes, identity providers or inference engines.
+Each technical repository owns its service or infrastructure configuration
+and deployment manifests. See the [architecture](ARCHITECTURE.md) for the
+boundaries between them.
 
-An idea does not become an approved project until the community and prospective
-maintainers agree to start work. Create additional repositories when there are
-contributors and maintainers ready to own them.
-
-See the [ecosystem architecture](ECOSYSTEM.md) for the proposed relationships
-between these projects and the initial platform scope.
-
-Every project should follow the [shared project principles](PROJECT-PRINCIPLES.md).
+Projects follow the [shared principles](PROJECT-PRINCIPLES.md). New projects
+need community agreement and maintainers; see the [proposal process](PROJECT-PROPOSAL.md).
 
 ## Lifecycle
 

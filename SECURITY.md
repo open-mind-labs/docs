@@ -14,3 +14,6 @@ Project maintainers should acknowledge reports, investigate, coordinate a fix an
 - Use independent review for sensitive changes.
 - Consider authentication, authorization, isolation and data handling in every externally usable service.
 - Keep private infrastructure configuration and incident information outside public repositories.
+- Protect tenant boundaries and service-to-service traffic; apply rate limits and quota controls appropriate to shared inference.
+- Give API keys an owner, expiration and revocation path; store credentials securely.
+- Minimize collection and retention of user data. Do not log prompts or model responses by default.

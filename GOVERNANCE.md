@@ -18,18 +18,12 @@ The organization maintains this shared documentation and coordinates projects. C
 
 A person may hold multiple roles. Project maintainers do not represent a project without the authority given to them by that project.
 
-## Projects
-
-Each project has its own maintainers and makes technical decisions in its repository. Project maintainers define their review process and keep their documentation up to date.
-
-Projects should follow the [shared project principles](PROJECT-PRINCIPLES.md). Local architecture and implementation decisions remain in the project repository.
-
 ## Ownership and authority
 
-- Project maintainers own project implementation, release and operational decisions.
-- Organization maintainers coordinate shared documentation, community access and cross-project decisions.
-- No contributor gains financial, access or decision-making authority solely by joining a discussion.
-- Administrative permissions are operational tools, not special technical authority.
+Project maintainers make technical and operational decisions in their
+repositories, following the [shared principles](PROJECT-PRINCIPLES.md).
+Organizers coordinate community access and cross-project work. Participation
+or administrative access alone does not grant financial or governance authority.
 
 ## Decisions
 

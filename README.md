@@ -1,12 +1,13 @@
 # OpenMind Labs
 
-OpenMind Labs is a community building an open, model-agnostic AI inference and
-orchestration platform.
+OpenMind Labs is a community building an open AI inference and model
+orchestration platform for self-hosted, open-weight models.
 
-OpenMind aims to provide unified access to models for coding, reasoning and
-other tasks through standard APIs. People can use compatible tools such as
-OpenCode, their own applications or other harnesses as clients; OpenMind
-focuses on model access, serving and infrastructure, not running the harness.
+OpenMind aims to provide unified access to models for coding, reasoning,
+vision, audio and other tasks through standardized APIs. Compatible
+applications and agent harnesses, such as OpenCode, can connect as clients;
+OpenMind focuses on model access, serving and infrastructure, not hosting
+agents or executing their tools.
 
 This repository documents how the community works. Technical implementation belongs in project repositories.
 
@@ -15,7 +16,7 @@ This repository documents how the community works. Technical implementation belo
 - [Community and membership](COMMUNITY.md)
 - [Governance and roles](GOVERNANCE.md)
 - [Projects and lifecycle](PROJECTS.md)
-- [Proposed ecosystem architecture](ECOSYSTEM.md)
+- [Architecture and initial technical plan](ARCHITECTURE.md)
 - [Shared project principles](PROJECT-PRINCIPLES.md)
 - [Project proposal process](PROJECT-PROPOSAL.md)
 - [Engineering baseline](ENGINEERING.md)
@@ -23,18 +24,6 @@ This repository documents how the community works. Technical implementation belo
 - [Code of Conduct](CODE_OF_CONDUCT.md)
 - [Security](SECURITY.md)
 
-## What we are building
-
-- Shared infrastructure and model serving
-- A model API for compatible applications and harnesses
-- Model discovery, selection and routing
-- Authentication, access and usage management
-- Model evaluation, observability and operations
-
-The `platform` and `model-orchestration` repositories separate infrastructure
-and deployment from the model API and orchestration. See the
-[project catalog](PROJECTS.md) and [architecture](ECOSYSTEM.md).
-
-## Community status
-
-OpenMind Labs is starting as a small community. The documentation here is intentionally concise and may evolve as members begin real work.
+OpenMind Labs is starting as a small community. The [architecture](ARCHITECTURE.md)
+describes the intended design, not completed services; the documentation will
+evolve as work begins.
